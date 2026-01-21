@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kalyani Portfolio</title>
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <!-- Base64 Placeholder Image -->
+         <button on click="showPhoto()">My Photo</button>
+         <br><br>
+        <img id="myImage" src="man.jpg" style="display: none; width: 200px; border-radius: 10px;">
+        <h1>Hi! I'm kalyani</h1>
+        <p>Web Developer & Designer</p>
+        <a href="#contact" class="btn">Contact Me</a>
+        <nav class="navbar">
+        <div class="logo"><strong>Kalyani</strong></div>
+        <ul class="nav-links"></ul>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-toggle" class="theme-toggle"><i id="theme-icon" class="fas fa-moon"></i></button></li>
+        </ul>
+    </nav>
+
+        <script>
+        function showPhoto() {
+            let img = document.getElementById("myImage");
+
+            if (img.style.display === "none") {
+                img.style.display = "block";
+            } else {
+                img.style.display = "none";
+            }
+        }
+    </script>
+    <!-- home Section -->
+    <div class="home-content">
+        <div class="text">
+            <h1>Hi, I'm Kalyani 👋</h1>
+            <h3>Web Developer & Designer</h3>
+            <p>
+                I create beautiful, responsive websites using HTML, CSS, JavaScript and React.
+                I love designing clean and modern user interfaces.
+            </p>
+
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+
+        <div class="image">
+            <img src="man.jpg" alt="My Photo">
+        </div>
+    </div>
+</section>
+
+    </header>
+
+    <!-- About Me Section -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I love creating beautiful and simple websites using HTML and CSS.
+            I’m passionate about learning web technologies and building projects.
+        </p>
+    </section>
+    <section id="home" class="hero">
+        <h1>Hi! I'm Kalyani</h1>
+        <p>Professional Web Developer & Designer</p>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+            <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+            <div class="skill-item"><i class="fab fa-react"></i><span>React</span></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>My Projects</h2>
+        <div class="project-cards">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio to showcase my work.</p>
+            </div>
+            <div class="card">
+                <h3>Calculator App</h3>
+                <p>A simple calculator built with HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="card">
+                <h3>To-Do List</h3>
+                <p>An interactive to-do list to manage tasks.</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-tags">WEB DESIGN</div>
+                <h3>Portfolio Project</h3>
+                <p>A high-performance personal website...</p>
+                <button class="btn btn-main" onclick="openModal('Portfolio Project', 'This project demonstrates modern UI/UX principles including Dark Mode and responsive layouts.', 'HTML, CSS, JavaScript')">View Details</button>
+            </div>
+            <div class="project-card">
+                <div class="project-tags">JAVASCRIPT</div>
+                <h3>Calculator App</h3>
+                <p>Logic-based arithmetic tool...</p>
+                <button class="btn btn-main" onclick="openModal('Calculator App', 'A functional calculator with dark mode and clean code logic.', 'JavaScript, CSS')">View Details</button>
+            </div>
+        </div>
+    </section>
+    <!-- Social Media Section -->
+    <section class="social-media">
+        <h2>Connect with Me</h2>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: kalyani@example.com</p>
+        <p>Phone: +91 8459175359</p>
+        <a href="mailto:kalyani@example.com" class="btn">Send Email</a>
+    </section>
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <form class="contact-form" action="https://formspree.io/f/your-id-here" method="POST">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-main">Send Message</button>
+        </form>
+    </section>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc"></p>
+            <p><strong>Tools:</strong> <span id="modalTech"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 kalyani
